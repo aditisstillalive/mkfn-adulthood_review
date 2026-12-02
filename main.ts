@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const REVIEW =
-  "Two stars: nobody can stop me having cake for dinner anymore, but nobody else buys the cake either. Would not recommend.";
+  "Two stars: nobody can stop me eating cake for dinner anymore, but nobody else buys the cake either. Would not recommend.";
 
 const MAX_CHARS = 160;
 const MAX_WORDS = 25;
